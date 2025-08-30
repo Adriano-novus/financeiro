@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerenciador Financeiro</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <div class="container">
+    <h1>💰 Minhas Contas</h1>
+
+    <form id="form-conta">
+      <input type="text" id="nome" placeholder="Nome da conta" required />
+      <input type="number" id="valor" placeholder="Valor (R$)" required />
+      <input type="date" id="vencimento" required />
+      <input type="number" id="parcelas" placeholder="Qtd. de parcelas" min="1" />
+      <select id="recorrente">
+        <option value="única">Única</option>
+        <option value="mensal">Mensal</option>
+      </select>
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <ul id="lista-contas"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
